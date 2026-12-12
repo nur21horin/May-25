@@ -1,0 +1,21 @@
+#include<iostream>
+using namespace std;
+
+int main(){
+    int t;
+    cin >> t;
+    while (t--) {
+        int r, b, d;
+        cin >> r >> b >> d;
+
+        // Ensure r is always the bigger value
+        if (r < b) swap(r, b);
+
+        // Condition for distribution
+        if (r <= b * (d + 1))
+            cout << "YES" << endl;
+        else
+            cout << "NO" << endl;
+    }
+    return 0;
+}
